@@ -4,6 +4,20 @@ import type { LogEntry } from './types';
 // track 形式は url に Spotify の共有リンクを貼るだけで OK (ジャケット画像は自動取得)。
 export const musicLog: LogEntry[] = [
   {
+    date: '2026-12-13',
+    tag: 'music',
+    kind: 'track',
+    text: 'LAST SONG -RhymeTube, SHEEDA',
+    url: 'https://open.spotify.com/intl-ja/track/7nH44tcWW82ohDN80sGTLe?si=66419cb2d4514c72',
+  },
+  {
+    date: '2026-12-13',
+    tag: 'music',
+    kind: 'track',
+    text: 'Tuff as fuck -MADEINBEN10',
+    url: 'https://open.spotify.com/intl-ja/track/7fewwETiju6qU5SxI1UpvL?si=02bd508e01f44b69',
+  },
+  {
     date: '2026-10-29',
     tag: 'music',
     kind: 'track',
